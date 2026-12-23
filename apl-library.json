@@ -1,0 +1,20 @@
+{
+  "name": "interlap",
+  "package": "interlap",
+  "version": "1.0.0",
+  "title": "مكتبة interlap للغة APL",
+  "description": "مكتبة interlap للغة APL. كلمات عربية للغة APL تلف حزمة interlap.",
+  "entry": "interlap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "interlap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "interlap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-interlap"
+}
